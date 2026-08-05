@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<LinearLayout
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Bloqueio de Chamadas por DDD"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:paddingBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/textStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:textSize="16sp"
+        android:paddingBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnAtivar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ativar bloqueio (definir como app padrão)"/>
+
+    <TextView
+        android:id="@+id/textContatosStatus"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingTop="16dp"
+        android:textSize="16sp"/>
+
+    <Button
+        android:id="@+id/btnPermitirContatos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Permitir acesso aos contatos"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDDDDD"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="DDDs sempre permitidos (separados por vírgula):"
+        android:textSize="15sp"/>
+
+    <EditText
+        android:id="@+id/editDdds"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ex: 79, 11"
+        android:inputType="text"/>
+
+    <Button
+        android:id="@+id/btnSalvarDdds"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Salvar"/>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#DDDDDD"
+        android:layout_marginTop="20dp"
+        android:layout_marginBottom="20dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Histórico de chamadas bloqueadas:"
+        android:textSize="15sp"
+        android:paddingBottom="8dp"/>
+
+    <Button
+        android:id="@+id/btnAtualizarHistorico"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Atualizar histórico"/>
+
+    <ListView
+        android:id="@+id/listHistorico"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginTop="8dp"/>
+
+</LinearLayout>
+</ScrollView>
